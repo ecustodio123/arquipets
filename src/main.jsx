@@ -103,8 +103,17 @@ function Hero() {
         </div>
       </div>
       <figure className="hero-visual">
-        <Photo image="portada" alt="Dos gatos en un circuito de madera con hamaca y repisas, junto a una biblioteca" eager fetchPriority="high" width="432" height="540" />
-        <figcaption>Circuito de pared instalado</figcaption>
+        <Photo
+          image="portada"
+          alt="Dos gatos en un circuito de pino con hamaca, repisas y rascador"
+          eager
+          fetchPriority="high"
+          srcSet="/images/portada-640.webp 640w, /images/portada.webp 1280w"
+          sizes="(max-width: 750px) 90vw, (max-width: 1450px) 44vw, 650px"
+          width="1280"
+          height="960"
+        />
+        <figcaption>Ambientación ilustrativa</figcaption>
       </figure>
     </section>
   )
@@ -125,7 +134,14 @@ function Highlights() {
 function About() {
   return (
     <section className="section shell two-columns about" id="nosotros" aria-labelledby="about-title">
-      <Photo image="nosotros" alt="Gatos en casetas y plataformas de un circuito de madera instalado en casa" />
+      <Photo
+        image="nosotros"
+        alt="Imagen ilustrativa de un gato atigrado descansando en un refugio de pino montado en la pared"
+        srcSet="/images/nosotros-640.webp 640w, /images/nosotros.webp 1280w"
+        sizes="(max-width: 750px) 90vw, (max-width: 1450px) 42vw, 600px"
+        width="1280"
+        height="853"
+      />
       <div>
         <SectionTitle label="Sobre nosotros" id="about-title">Diseñamos espacios <em>pensando en ellos.</em></SectionTitle>
         <p className="intro">En Arquipets reunimos arquitectura, diseño y trabajo artesanal para que los gatos tengan más lugares donde sentirse en casa.</p>
